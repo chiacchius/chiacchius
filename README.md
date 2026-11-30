@@ -23,15 +23,11 @@ role:      PhD Candidate in Electronic Engineering @ University of Rome "Tor Ver
 focus:     Cybersecurity
 research:  [ 5G technology, System security, Network security ]
 side_gig:  Apps & websites — personal projects and work for small/medium businesses
-motto:     "Break it, understand it, then build it better."
 ```
 
-- 🔐 I research **cybersecurity**, with a focus on **5G**, **system** and **network security**.
-- 📡 I spend my days between protocol stacks, testbeds and packet captures.
-- 🧩 **In my free time I develop apps and websites** — both personal projects and tailor-made solutions for **small and medium-sized businesses**: from the first mockup to deployment and maintenance.
-- 🛠️ Full-stack by necessity, security-minded by training: mobile apps, web platforms, automation and cloud infrastructure.
-- 💬 Happy to talk about security, 5G, Flutter, or why your website should load in under a second.
-
+- I research **cybersecurity**, with a focus on **5G**, **system** and **network security**.
+- I spend my days between protocol stacks, testbeds and packet captures.
+- **In my free time I develop apps and websites** — both personal projects and tailor-made solutions for **small and medium-sized businesses**: from the first mockup to deployment and maintenance.
 <br />
 
 ## 💼 What I build on the side
