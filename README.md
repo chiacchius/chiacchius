@@ -1,60 +1,119 @@
-# Welcome to my GitHub Profile! 👋
+<div align="center">
 
-Hi everyone! I’m Matteo Chiacchia, and I am pursuing PhD in Electronic Engineering at the University of ‘Tor Vergata,’ with a focus on Cybersecurity.
-- 📱 5G technology.
-- 💻 System security.
-- 🌐 Network security.<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2980,100:26d0ce&height=190&section=header&text=Matteo%20Chiacchia&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=PhD%20Candidate%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%205G%20%E2%80%A2%20Dev&descAlignY=58&descSize=18" alt="banner" />
 
-<h2 align="center"> My Stats 📊</h2>
-<table align="center">
+<a href="https://github.com/chiacchius">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=26D0CE&center=true&vCenter=true&width=620&lines=Security+%26+5G+research+by+day;Apps+and+websites+by+night;Building+software+for+people+and+SMEs" alt="typing" />
+</a>
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=chiacchius&style=flat-square&color=26d0ce&label=Profile+views" alt="profile views" />
+<a href="https://github.com/chiacchius?tab=followers"><img src="https://img.shields.io/github/followers/chiacchius?style=flat-square&color=26d0ce&labelColor=1a2980&label=Followers" alt="followers" /></a>
+
+</div>
+
+---
+
+## 🧑‍🚀 About me
+
+```yaml
+name:      Matteo Chiacchia
+role:      PhD Candidate in Electronic Engineering @ University of Rome "Tor Vergata"
+focus:     Cybersecurity
+research:  [ 5G technology, System security, Network security ]
+side_gig:  Apps & websites — personal projects and work for small/medium businesses
+motto:     "Break it, understand it, then build it better."
+```
+
+- 🔐 I research **cybersecurity**, with a focus on **5G**, **system** and **network security**.
+- 📡 I spend my days between protocol stacks, testbeds and packet captures.
+- 🧩 **In my free time I develop apps and websites** — both personal projects and tailor-made solutions for **small and medium-sized businesses**: from the first mockup to deployment and maintenance.
+- 🛠️ Full-stack by necessity, security-minded by training: mobile apps, web platforms, automation and cloud infrastructure.
+- 💬 Happy to talk about security, 5G, Flutter, or why your website should load in under a second.
+
+<br />
+
+## 💼 What I build on the side
+
+<table>
   <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=chiacchius&theme=tokyonight&show_icons=true&include_all_commits=true" alt="GitHub Stats">
+    <td width="33%" align="center">
+      <h3>📱 Mobile apps</h3>
+      Cross-platform apps built with <b>Flutter / Dart</b>, from idea to store release.
     </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiacchius&theme=tokyonight&show_icons=true&layout=compact&exclude_repo=MPSMF_CamryUSASales" alt="Top Languages">
+    <td width="33%" align="center">
+      <h3>🌐 Websites</h3>
+      Fast, responsive and SEO-friendly sites — showcase, e-commerce and custom web apps.
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=chiacchius&theme=tokyonight" alt="GitHub Streak">
+    <td width="33%" align="center">
+      <h3>🏢 Solutions for SMEs</h3>
+      Tailor-made tools, automations and cloud deployments for small and medium businesses.
     </td>
   </tr>
 </table>
+
 <br />
 
-<!-- Per includere repository private, dovrai:
+## 🧰 Tech stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,go,c,java,js,dart,html,css,bash,r&theme=dark" alt="languages" />
+
+**Frameworks & Tools**
+
+<img src="https://skillicons.dev/icons?i=flutter,nodejs,react,docker,git,github,linux,apple,vscode,postman&theme=dark" alt="tools" />
+
+**Cloud & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare,nginx,mysql,mongodb&theme=dark" alt="cloud" />
+
+<sub>Also working with <b>DigitalOcean</b> · <b>Oracle Cloud</b> · <b>GNS3</b> · <b>Wireshark</b> · <b>Microsoft 365</b></sub>
+
+</div>
+
+<br />
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chiacchius&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=26d0ce&icon_color=26d0ce&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiacchius&layout=compact&langs_count=8&hide_border=true&exclude_repo=MPSMF_CamryUSASales&title_color=26d0ce&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=chiacchius&hide_border=true&background=0d1117&stroke=26d0ce&ring=26d0ce&fire=1a2980&currStreakLabel=26d0ce&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub streak" />
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=chiacchius&bg_color=0d1117&color=26d0ce&line=26d0ce&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=chiacchius&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
+
+</div>
+
+<br />
+
+## 📫 Get in touch
+
+<div align="center">
+
+<a href="https://github.com/chiacchius"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/matteo-chiacchia-10a895275/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:matteoch99@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br /><br />
+
+<i>Have an idea for an app or a website? Let's talk. 🚀</i>
+
+</div>
+
+<!--
+Per includere le statistiche delle repository private:
 1. Forkare il progetto github-readme-stats
-2. Deployare la tua istanza su Vercel
-3. Aggiungere il tuo GitHub Personal Access Token nelle variabili d'ambiente
-4. Modificare l'URL sopra per puntare alla tua istanza personalizzata
---> 
+2. Deployare la propria istanza su Vercel
+3. Aggiungere il GitHub Personal Access Token nelle variabili d'ambiente
+4. Sostituire "github-readme-stats.vercel.app" con l'URL della propria istanza
+-->
 
-### Languages and Tools
-
-<br />
-
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=Python&logoColor=white)](https://www.python.org/)
-[![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=GNU-Bash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=Go&logoColor=white)](https://golang.org/)
-[![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=C&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=Java&logoColor=white)](https://www.java.com/)
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=Dart&logoColor=white)](https://dart.dev/)
-[![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=CSS3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=R&logoColor=white)](https://www.r-project.org/)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)](https://www.docker.com/)
-[![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=Linux&logoColor=white)](https://www.linux.org/)
-[![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=Apple&logoColor=white)](https://www.apple.com/macos/)
-[![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=Git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?logo=github)](https://github.com/chiacchius)
-[![Amazon AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?style=flat-square&logo=Amazon-AWS&logoColor=white)](https://aws.amazon.com/)
-[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=Google-Cloud&logoColor=white)](https://cloud.google.com/)
-[![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0088D4?style=flat-square&logo=Microsoft-Azure&logoColor=white)](https://azure.microsoft.com/)
-[![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=DigitalOcean&logoColor=white)](https://www.digitalocean.com/)
-[![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=Oracle&logoColor=white)](https://www.oracle.com/cloud/)
-[![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=flat-square&logo=microsoft-office&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365)
-[![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=Visual-Studio-Code&logoColor=white)](https://code.visualstudio.com/)
-[![GNS3](https://img.shields.io/badge/GNS3-Network%20Simulation-orange)](https://www.gns3.com/)
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:26d0ce,100:1a2980&height=110&section=footer" alt="footer" />
