@@ -68,7 +68,7 @@ advanced testing methodologies and automation frameworks.
 
 | Year | Publication | Venue |
 |:----:|:------------|:------|
-| 2026 | Bullet Signaling: Precise Message Spoofing Against 4G/5G Access Security | *to appear* |
+| 2026 | [Bullet Signaling: Precise Message Spoofing Against 4G/5G Access Security](https://ceur-ws.org/Vol-4198/paper52.pdf) | *ITASEC &amp; SERICS 2026*, CEUR-WS Vol. 4198 |
 | 2025 | [5GMap: Enabling External Audits of Access Security and Attach Procedures in Real-World Cellular Deployments](https://doi.org/10.1016/j.comcom.2025.108091) | *Computer Communications*, Vol. 234 |
 | 2024 | [5GMap: User-Driven Audit of Access Security Configurations in Cellular Networks](https://doi.org/10.23919/WONS60642.2024.10449586) | *WONS 2024*, Chamonix |
 
