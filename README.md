@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2980,100:26d0ce&height=190&section=header&text=Matteo%20Chiacchia&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Security%20Engineer%20%E2%80%A2%20Network%20%26%20Mobile%20Network%20Security&descAlignY=58&descSize=18" alt="banner" />
+<img src="./assets/header.svg" width="100%" alt="Matteo Chiacchia — Security Engineer" />
 
 <a href="https://github.com/chiacchius">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=26D0CE&center=true&vCenter=true&width=680&lines=Security+engineer+%26+4G%2F5G+researcher;Breaking+mobile+networks+to+make+them+safer;Apps+and+websites+by+night%2C+also+for+SMEs" alt="typing" />
@@ -69,7 +69,7 @@ advanced testing methodologies and automation frameworks.
 | Year | Publication | Venue |
 |:----:|:------------|:------|
 | 2026 | Bullet Signaling: Precise Message Spoofing Against 4G/5G Access Security | *to appear* |
-| 2025 | [5GMap: Enabling External Audits of Access Security and Attach Procedures in Real-World Cellular Deployments](https://doi.org/10.1016/j.comcom.2025.108091) — **first author** | *Computer Communications*, Vol. 234 |
+| 2025 | [5GMap: Enabling External Audits of Access Security and Attach Procedures in Real-World Cellular Deployments](https://doi.org/10.1016/j.comcom.2025.108091) | *Computer Communications*, Vol. 234 |
 | 2024 | [5GMap: User-Driven Audit of Access Security Configurations in Cellular Networks](https://doi.org/10.23919/WONS60642.2024.10449586) | *WONS 2024*, Chamonix |
 
 <br />
@@ -200,4 +200,4 @@ Per includere le statistiche delle repository private:
 4. Sostituire "github-readme-stats.vercel.app" con l'URL della propria istanza
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:26d0ce,100:1a2980&height=110&section=footer" alt="footer" />
+<div align="center"><sub>⚡ <i>"Break it, understand it, then build it better."</i></sub></div>

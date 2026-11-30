@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Matteo Chiacchia - Security Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1b4c"/>
+      <stop offset="55%" stop-color="#1a2980"/>
+      <stop offset="100%" stop-color="#26d0ce"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#26d0ce" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="220" rx="12" fill="url(#bg)"/>
+
+  <path d="M0 148 C 160 108, 300 196, 480 160 C 650 126, 820 182, 1000 140 L1000 220 L0 220 Z" fill="url(#wave)"/>
+  <path d="M0 176 C 180 142, 340 210, 520 180 C 700 150, 850 200, 1000 172 L1000 220 L0 220 Z" fill="#ffffff" fill-opacity="0.12"/>
+
+  <g fill="#26d0ce" fill-opacity="0.5">
+    <circle cx="905" cy="52" r="3"/><circle cx="944" cy="36" r="3"/><circle cx="870" cy="34" r="3"/>
+    <circle cx="950" cy="70" r="2"/><circle cx="912" cy="22" r="2"/>
+  </g>
+  <g stroke="#26d0ce" stroke-opacity="0.35" stroke-width="1" fill="none">
+    <path d="M905 52 L944 36 M905 52 L870 34 M905 52 L950 70 M944 36 L912 22"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" fill="none">
+    <path d="M62 86 a 26 26 0 0 1 36 0"/>
+    <path d="M48 70 a 46 46 0 0 1 64 0"/>
+    <path d="M34 54 a 66 66 0 0 1 92 0"/>
+  </g>
+  <circle cx="80" cy="98" r="5" fill="#ffffff" fill-opacity="0.75"/>
+
+  <text x="500" y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="bold" fill="#ffffff">Matteo Chiacchia</text>
+  <text x="500" y="124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#bdf3f2">SECURITY ENGINEER</text>
+  <text x="500" y="152" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#e6fbfa" fill-opacity="0.9">Network &#38; Mobile Network Security  &#183;  4G/5G  &#183;  SDR  &#183;  Dev</text>
+</svg>
