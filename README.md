@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Matteo Chiacchia — Security Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Matteo Chiacchia, Security Engineer" />
 
 <a href="https://github.com/chiacchius">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=26D0CE&center=true&vCenter=true&width=680&lines=Security+engineer+%26+4G%2F5G+researcher;Breaking+mobile+networks+to+make+them+safer;Apps+and+websites+by+night%2C+also+for+SMEs" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=26D0CE&center=true&vCenter=true&width=680&lines=Security+engineer%2C+mobile+networks;I+fuzz+4G%2F5G+protocol+stacks+for+a+living;USRP%2C+srsRAN%2C+Open5GS%2C+Wireshark;Apps+and+websites+on+the+side" alt="typing" />
 </a>
 
 <br />
@@ -18,53 +18,54 @@
 
 ---
 
-## 🧑‍🚀 About me
+## About me
 
 ```yaml
 name:      Matteo Chiacchia
-role:      Security Engineer — Network & Mobile Network Security
-work:      Researcher @ CNIT — National Inter-University Consortium for Telecommunications
-study:     PhD Candidate in Electronic Engineering @ University of Rome "Tor Vergata"
+role:      Security Engineer, Network & Mobile Network Security
+work:      Researcher at CNIT, National Inter-University Consortium for Telecommunications
+study:     PhD candidate in Electronic Engineering, University of Rome "Tor Vergata"
 focus:     [ 4G/5G security, protocol analysis, SDR, offensive security ]
-side_gig:  Apps & websites — personal projects and work for small/medium businesses
+side_gig:  Apps and websites, mine and for small businesses
 languages: [ Italian (native), English (B2) ]
 ```
 
-Cybersecurity researcher and engineer working on **mobile network security**, **wireless communications**
-and **security assessment for telecom environments**. My background sits between academic research and
-industrial R&D, with hands-on work on offensive security, protocol analysis and the development of
-advanced testing methodologies and automation frameworks.
+Cybersecurity researcher and engineer. I work on mobile network security and build the tooling that
+tests it: SDR rigs, protocol fuzzers, and the automation around them. Half academic research, half
+industrial R&D.
 
-- 📡 I build **SDR-based tooling (USRP)** for LTE/5G protocol stress-testing and **protocol fuzzers** that find non-compliant and vulnerable implementations in commercial deployments.
-- 🔐 I run **security assessments** across multi-vendor LTE deployments and interconnection interfaces (SS7/Diameter/GTP), including defense-sector engagements under NDA.
-- 🤖 I designed an **MCP Server** that lets LLMs drive proprietary testing tools, cutting manual assessment effort.
-- 🎓 I **teach** wireless attack surfaces in a bachelor-level penetration testing course and co-design wireless security CTF challenges for **RHC 2026** (Red Hot Cyber × Hack The Box).
-- 🧩 **In my free time I develop apps and websites** — both personal projects and tailor-made solutions for **small and medium-sized businesses**, from the first mockup to deployment and maintenance.
+- SDR tooling on USRP for LTE/5G protocol stress-testing, and fuzzers built by extending open-source stacks to find non-compliant implementations in commercial deployments.
+- Security assessments across multi-vendor LTE deployments (Nokia, Ericsson, Huawei) and interconnection interfaces: SS7, Diameter, GTP. Part of it for the defense sector, under NDA.
+- An MCP server that lets LLMs drive proprietary testing tools, so international interconnection tests stop being hand-driven.
+- A custom C++ SIP client wired to srsRAN and real USIMs, placing VoLTE, VoNR and VoWiFi calls to check SIP/IMS compliance.
+- An SDR method for reconnaissance and vulnerability assessment of commercial networks via fake UE injection, with no physical access to RAN or Core.
+- Teaching: over-the-air attacks in a bachelor-level penetration testing course, plus wireless CTF challenges for RHC 2026 with Red Hot Cyber and Hack The Box.
+- Nights and weekends: apps and websites, for myself and for small businesses, from mockup to deployment and maintenance.
 
 <br />
 
-## 🔬 Research
+## Research
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🇪🇺 RESTART <sub><i>2023 – Present</i></sub></h3>
+      <h3>RESTART <sub><i>2023 – present</i></sub></h3>
       <sub><b>NextGenerationEU</b></sub><br /><br />
-      Resilient 5G/6G networks, distributed cloud, AI and secure multi-domain infrastructures.
-      I work on the LIAISON part: advanced security testing methodologies, adaptive security controls
-      for SDN telecom networks and <b>5G protocol fuzzing</b> of key 3GPP interfaces.
+      Resilient 5G/6G networks, distributed cloud and secure multi-domain infrastructure.
+      In the LIAISON strand I work on security testing methods, adaptive controls for
+      software-defined telecom networks, and <b>5G protocol fuzzing</b> of key 3GPP interfaces.
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ COMPAD <sub><i>2023 – 2025</i></sub></h3>
+      <h3>COMPAD <sub><i>2023 – 2025</i></sub></h3>
       <sub><b>European Defence Fund</b></sub><br /><br />
-      Next-generation secure multi-domain defence communications, integrating civil 5G with military
-      technologies for land, maritime, air and space missions. I contribute <b>5G security
-      reconnaissance</b> methodologies under realistic operational conditions.
+      Defence communications that put civil 5G infrastructure together with military technology for
+      land, maritime, air and space missions. I build the <b>5G reconnaissance</b> methods used to
+      find and characterise vulnerabilities under realistic operating conditions.
     </td>
   </tr>
 </table>
 
-### 📄 Selected publications
+### Publications
 
 | Year | Publication | Venue |
 |:----:|:------------|:------|
@@ -74,28 +75,28 @@ advanced testing methodologies and automation frameworks.
 
 <br />
 
-## 💼 What I build on the side
+## Side work
 
 <table>
   <tr>
     <td width="33%" align="center">
-      <h3>📱 Mobile apps</h3>
-      Cross-platform apps with <b>Flutter</b> and <b>React Native</b> — from idea to store release.
+      <h3>Mobile apps</h3>
+      Flutter and React Native, from idea to store release.
     </td>
     <td width="33%" align="center">
-      <h3>☁️ Serverless backends</h3>
-      <b>Supabase</b> / <b>Firebase</b> backends with authentication and <b>in-app payments</b>.
+      <h3>Serverless backends</h3>
+      Supabase or Firebase, with authentication and in-app payments.
     </td>
     <td width="33%" align="center">
-      <h3>🏢 Solutions for SMEs</h3>
-      Websites, tailor-made tools, automations and cloud deployments for small and medium businesses.
+      <h3>Small businesses</h3>
+      Websites, internal tools, automations and the cloud setup they run on.
     </td>
   </tr>
 </table>
 
 <br />
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -144,19 +145,19 @@ advanced testing methodologies and automation frameworks.
 
 <br />
 
-## 🎓 Education
+## Education
 
 | Period | Qualification | Institution |
 |:------:|:--------------|:------------|
-| 2023 – Present | **PhD in Electronic Engineering** — Cybersecurity for Mobile Networks | University of Rome "Tor Vergata" |
-| 2020 – 2023 | **M.Sc. in Computer Engineering** — Cybersecurity | University of Rome "Tor Vergata" |
-| 2017 – 2020 | **B.Sc. in Computer Engineering** | University of Rome "Tor Vergata" |
+| 2023 – present | PhD in Electronic Engineering, Cybersecurity for Mobile Networks | University of Rome "Tor Vergata" |
+| 2020 – 2023 | M.Sc. in Computer Engineering, Cybersecurity | University of Rome "Tor Vergata" |
+| 2017 – 2020 | B.Sc. in Computer Engineering | University of Rome "Tor Vergata" |
 
-<sub>M.Sc. thesis: <i>5GMap — A Framework for the Analysis and Evaluation of Configuration and Security in Mobile Networks</i>.</sub>
+<sub>M.Sc. thesis: <i>5GMap, A Framework for the Analysis and Evaluation of Configuration and Security in Mobile Networks</i>.</sub>
 
 <br />
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -178,7 +179,7 @@ advanced testing methodologies and automation frameworks.
 
 <br />
 
-## 📫 Get in touch
+## Contact
 
 <div align="center">
 
@@ -188,7 +189,7 @@ advanced testing methodologies and automation frameworks.
 
 <br /><br />
 
-<i>Have an idea for an app or a website? Let's talk. 🚀</i>
+<sub>Available for freelance app and website work. Email is the fastest way to reach me.</sub>
 
 </div>
 
@@ -199,5 +200,3 @@ Per includere le statistiche delle repository private:
 3. Aggiungere il GitHub Personal Access Token nelle variabili d'ambiente
 4. Sostituire "github-readme-stats.vercel.app" con l'URL della propria istanza
 -->
-
-<div align="center"><sub>⚡ <i>"Break it, understand it, then build it better."</i></sub></div>
