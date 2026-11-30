@@ -77,14 +77,19 @@ side_gig:  Apps & websites — personal projects and work for small/medium busin
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chiacchius&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=26d0ce&icon_color=26d0ce&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chiacchius&show_icons=true&count_private=true&hide_border=true&title_color=26d0ce&icon_color=26d0ce&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiacchius&layout=compact&langs_count=8&hide_border=true&exclude_repo=MPSMF_CamryUSASales&title_color=26d0ce&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" />
 
 <img height="165" src="https://streak-stats.demolab.com?user=chiacchius&hide_border=true&background=0d1117&stroke=26d0ce&ring=26d0ce&fire=1a2980&currStreakLabel=26d0ce&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub streak" />
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=chiacchius&bg_color=0d1117&color=26d0ce&line=26d0ce&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+<br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=chiacchius&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
+<img width="92%" src="https://ghchart.rshah.org/26d0ce/chiacchius" alt="Contribution graph" />
+
+<br /><br />
+
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chiacchius&theme=github_dark" alt="Most commit language" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chiacchius&theme=github_dark&utcOffset=1" alt="Productive time" />
 
 </div>
 
